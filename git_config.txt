@@ -1,0 +1,29 @@
+# Git Configuration File
+# Edit this file to change repository URLs and branch names
+# Format: KEY=VALUE
+# Lines starting with # are comments and will be ignored
+
+# IAM_Service Configuration
+IAM_SERVICE_REPO_URL=https://github.com/OJT-Laboratory-Project/IAM-Service.git
+IAM_SERVICE_BRANCH=master
+
+# Laboratory_Service Configuration
+LABORATORY_SERVICE_REPO_URL=https://github.com/OJT-Laboratory-Project/Laboratory-Service.git
+LABORATORY_SERVICE_BRANCH=master
+
+# Front_End Configuration
+FRONT_END_REPO_URL=https://github.com/OJT-Laboratory-Project/Front-End-Laboratory.git
+FRONT_END_BRANCH=master
+
+# Monitoring_Service Configuration
+MONITORING_SERVICE_REPO_URL=https://github.com/OJT-Laboratory-Project/Monitoring-Service.git
+MONITORING_SERVICE_BRANCH=master
+
+# Simulator_Service Configuration
+SIMULATOR_SERVICE_REPO_URL=https://github.com/OJT-Laboratory-Project/Simulator-Service.git
+SIMULATOR_SERVICE_BRANCH=master
+
+# WareHouse_Service Configuration
+WAREHOUSE_SERVICE_REPO_URL=https://github.com/OJT-Laboratory-Project/WareHouse-Service.git
+WAREHOUSE_SERVICE_BRANCH=master
+
